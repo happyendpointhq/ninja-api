@@ -269,6 +269,22 @@ If you need a recurring export of a whole catalog instead of API calls,
 
 ---
 
+## No-code scrapers on Apify
+
+Prefer a form to code? We publish five Ninja scrapers on the Apify Store. Fill in the input, run it once or on a schedule, and export the results as JSON, CSV or Excel. Runs are billed to your own Apify account. For live data inside an app, use this API.
+
+| Actor | What it collects |
+|---|---|
+| [Ninja Grocery Product Scraper: Prices and Catalog](https://apify.com/happyendpoint/ninja-saudi-grocery-product-scraper) | Read the grocery, beauty and pharmacy catalog that Ninja serves in Saudi Arabia: find the stores at a delivery point, then search products, browse a category or brand, and get prices, discounts, units, categories and brands for price monitoring. |
+| [Ninja Scraper: Saudi Restaurants and Delivery](https://apify.com/happyendpoint/ninja-saudi-restaurant-scraper) | Find restaurants that deliver to any point in Saudi Arabia on Ninja. Get branch name, open status, rating, delivery distance and fee, running offers and matching dishes. Filter by cuisine, free delivery, top rating or offers, or open a branch. |
+| [Ninja Food Deals Scraper: Offers, Banners and Searches](https://apify.com/happyendpoint/ninja-saudi-food-deals-scraper) | Pull the discount campaigns Ninja runs for restaurants at any delivery point in Saudi Arabia: campaign titles, the discounted dishes with their old and new prices, home page collections and banners, plus search suggestions and trending keywords for market research. |
+| [Ninja Saudi Menu Scraper: Dishes, Prices, Delivery Fees](https://apify.com/happyendpoint/ninja-saudi-menu-scraper) | Read the full menu of one Ninja branch in Saudi Arabia: every section and dish with variants, prices in riyals and stock, calories and allergens where listed, plus its delivery fee bands (with the free delivery threshold where the branch sets one), its discounted dishes and suggested add-ons. |
+| [Ninja Stock & Offers Scraper: Promotions and Search Trends](https://apify.com/happyendpoint/ninja-saudi-stock-offers-scraper) | Monitor what Ninja grocery stores in Saudi Arabia stock and promote: live stock counts per product, store promotions with buy-and-get terms, promoted product slots, merchandising tags, story banners and the most searched shopping phrases with their frequencies. |
+
+How the actors, this API and our datasets compare: [Ninja scraper guide](https://happyendpoint.com/ninja-scraper?utm_source=github&utm_medium=readme&utm_campaign=ninja-api). All 59 of our actors, for 27 platforms: [happyendpoint-apify-actors](https://github.com/happyendpointhq/happyendpoint-apify-actors).
+
+---
+
 ## Use it from Claude, Cursor or any MCP client
 
 RapidAPI exposes every endpoint as an MCP tool, so an AI assistant can query Ninja prices and
